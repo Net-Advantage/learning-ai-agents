@@ -1,0 +1,49 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{827E0CD3-B72D-47B6-A68D-7590B98EB39B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "contracts", "contracts", "{FFBE31B8-50B9-B415-22BC-2F92C97CADA3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayeCalculator.Dto", "src\contracts\PayeCalculator.Dto\PayeCalculator.Dto.csproj", "{12BEC18C-0F3C-0D7D-7484-A16B2182761E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayeCalculator.Dto.Mcp", "src\contracts\PayeCalculator.Dto.Mcp\PayeCalculator.Dto.Mcp.csproj", "{2C529057-4AB9-A89E-CA4E-063274E35D61}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "persistence", "persistence", "{3BA5312F-4CB7-F189-D5EC-6A9485924027}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PayeCalculator.Persistence", "src\persistence\PayeCalculator.Persistence\PayeCalculator.Persistence.csproj", "{AA4A29DB-85D6-AB75-6F99-44F65EF692B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{12BEC18C-0F3C-0D7D-7484-A16B2182761E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{12BEC18C-0F3C-0D7D-7484-A16B2182761E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{12BEC18C-0F3C-0D7D-7484-A16B2182761E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{12BEC18C-0F3C-0D7D-7484-A16B2182761E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C529057-4AB9-A89E-CA4E-063274E35D61}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C529057-4AB9-A89E-CA4E-063274E35D61}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C529057-4AB9-A89E-CA4E-063274E35D61}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C529057-4AB9-A89E-CA4E-063274E35D61}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA4A29DB-85D6-AB75-6F99-44F65EF692B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA4A29DB-85D6-AB75-6F99-44F65EF692B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA4A29DB-85D6-AB75-6F99-44F65EF692B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA4A29DB-85D6-AB75-6F99-44F65EF692B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FFBE31B8-50B9-B415-22BC-2F92C97CADA3} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{12BEC18C-0F3C-0D7D-7484-A16B2182761E} = {FFBE31B8-50B9-B415-22BC-2F92C97CADA3}
+		{2C529057-4AB9-A89E-CA4E-063274E35D61} = {FFBE31B8-50B9-B415-22BC-2F92C97CADA3}
+		{3BA5312F-4CB7-F189-D5EC-6A9485924027} = {827E0CD3-B72D-47B6-A68D-7590B98EB39B}
+		{AA4A29DB-85D6-AB75-6F99-44F65EF692B4} = {3BA5312F-4CB7-F189-D5EC-6A9485924027}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7B9E43F5-A71E-4517-A2EB-E45EF4A39AE7}
+	EndGlobalSection
+EndGlobal

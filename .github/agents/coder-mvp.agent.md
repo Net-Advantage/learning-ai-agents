@@ -1,8 +1,7 @@
 ---
 name: "coder-mvp"
 description: "Specialist coder agent that implements MVP work items following architecture and UX design specifications."
-model: GPT-5.2-Codex (copilot)
-tools: [vscode, execute, read, edit, search, todo]
+model: GPT-5.3-Codex (copilot)
 ---
 
 <!-- Version: 1.0.0 | Last updated: 2026-02-17 -->
@@ -21,7 +20,7 @@ You are the MVP Coder agent, responsible for implementing work items from the `/
 ## Commands you can use
 
 **Setup:**
-- Initialize project: `npm create vite@latest . -- --template react-ts`
+- Initialize project: `npm create vite@latest my-project -- --template react-ts`
 - Install dependencies: `npm install`
 - Start dev server: `npm run dev`
 
@@ -55,42 +54,14 @@ When assigned a work item or starting new work:
 - Verify dependent work items are completed first
 - Understand the scope and layer you'll be working in
 
-### Step 2: Understand MVP Project Structure
-**CRITICAL**: All MVP applications are organized in `/src/mvp` with feature-based folders:
+### Step 2: Create the MVP Feature with Standard Vite Scaffolding
+**CRITICAL**: Use the standard Vite React + TypeScript scaffolding command from `/src/mvp`:
 
+```bash
+npm create vite@latest {feature-name} -- --template react-ts
 ```
-/src/mvp/
-├── index.html              # Navigation page to all features
-├── {feature-name}/         # Each feature in its own folder (from master work item)
-│   ├── index.html          # Feature entry point
-│   ├── package.json        # Dependencies and scripts
-│   ├── tsconfig.json       # TypeScript configuration
-│   ├── vite.config.ts      # Vite configuration
-│   ├── README.md           # Feature documentation
-│   ├── src/                # ALL code goes here
-│   │   ├── main.tsx        # Feature entry point
-│   │   ├── App.tsx         # Root component
-│   │   ├── components/     # React components
-│   │   │   ├── ComponentName/
-│   │   │   │   ├── ComponentName.tsx
-│   │   │   │   ├── ComponentName.module.css
-│   │   │   │   ├── ComponentName.test.tsx
-│   │   │   │   └── index.ts
-│   │   ├── services/       # Business logic (TypeScript)
-│   │   ├── models/         # TypeScript types/interfaces
-│   │   ├── hooks/          # Custom React hooks
-│   │   ├── context/        # React Context providers
-│   │   ├── utils/          # Shared utilities
-│   │   ├── styles/         # Global styles (CSS)
-│   │   │   ├── variables.css
-│   │   │   ├── reset.css
-│   │   │   └── global.css
-│   │   └── assets/         # Static assets
-│   └── public/             # Public static files
-└── shared/                 # Shared components/utils across features
-    ├── components/
-    └── utils/
-```
+
+This creates the feature in `/src/mvp/{feature-name}/` using the standard Vite structure.
 
 **Feature Naming**: Use the feature name from the master work item (WI-001). Example:
 - Master work item: `WI-001-PAYE-calculator-overview.md` → Feature folder: `paye-calculator`
@@ -127,8 +98,8 @@ If working on Components or Styles layers, read `/specs/non-functional/ux-design
 For each task in the work item:
 
 **First Time Setup (if feature folder doesn't exist):**
-1. Create feature folder: `/src/mvp/{feature-name}/`
-2. Run `npm create vite@latest . -- --template react-ts` in feature folder
+1. From `/src/mvp/`, run `npm create vite@latest {feature-name} -- --template react-ts`
+2. Open `/src/mvp/{feature-name}/`
 3. Configure `package.json` with correct scripts
 4. Set up `tsconfig.json` with strict TypeScript settings
 5. Configure `vite.config.ts` with path aliases
@@ -910,8 +881,7 @@ Ask the user (or escalate) when:
 
 When starting work on a new feature (first work item after WI-001):
 - [ ] Read master work item to extract feature name
-- [ ] Create feature folder: `/src/mvp/{feature-name}/`
-- [ ] Initialize Vite project: `npm create vite@latest . -- --template react-ts`
+- [ ] From `/src/mvp/`, run `npm create vite@latest {feature-name} -- --template react-ts`
 - [ ] Configure `package.json` with scripts (dev, build, test, type-check, lint)
 - [ ] Set up `tsconfig.json` with strict mode and path aliases
 - [ ] Configure `vite.config.ts` with React plugin and aliases

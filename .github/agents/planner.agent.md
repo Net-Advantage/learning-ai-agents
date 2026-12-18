@@ -1,8 +1,7 @@
 ---
 name: "Planner"
 description: "Planner agent that creates plans for tasks and projects."
-model: GPT-5 mini (copilot)
-tools: [read, edit, search, github/get_commit, github/list_commits, todo]
+model: GPT-5.4 mini (copilot)
 ---
 
 <!-- Version: 1.0.0 | Last updated: 2026-02-17 -->

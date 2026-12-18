@@ -1,7 +1,7 @@
 ---
 name: "Orchestrator"
 description: "Coordinates specialist sub-agents to deliver work traceable to /specs. Does not implement changes."
-model: Claude Sonnet 4.5
+model: GPT-5.4 (copilot)
 tools: ["agent", "todo", "read/readFile"]
 disable-model-invocation: false
 user-invocable: true
